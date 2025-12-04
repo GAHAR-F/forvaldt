@@ -1,0 +1,44 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        }
+body{
+    background-image: url('red-light-round-podium-black-background-mock-up.jpg');
+    background-size: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#form{
+    justify-content: center;
+    margin-bottom: 50px;
+    margin-top: 250px;
+
+}
+#error{
+    color:red
+}
+label{
+    color: white;
+    font-size: 25px;
+}
+input{
+    margin: 8px;
+    padding: 10px;
+    background-color: rgb(161, 176, 183);
+    border: rgb(210, 72, 72);
+    border-radius: 15px;
+    color: rgb(247, 242, 243);
+    font-size: 20px;
+}
+button{
+    margin: 8px;
+    padding: 10px;
+    background-color: rgb(161, 176, 183);
+    border: rgb(210, 72, 72);
+    border-radius: 15px;
+    color: rgb(247, 242, 243);
+    font-size: 20px;
+}
